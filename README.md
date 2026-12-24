@@ -20,7 +20,7 @@ GitHub показывает тетради для чтения. Для запу�
 | 03 | Функции, копии и итераторы | [Открыть](tasks/01-python-sql/03-functions.ipynb) | [Решение](solutions/01-python-sql/03-functions.ipynb) |
 | 04 | Поиск пары с заданной суммой | [Открыть](tasks/01-python-sql/04-count_pairs.ipynb) | [Решение](solutions/01-python-sql/04-count_pairs.ipynb) |
 | 05 | Отрезки массива и границы поиска | [Открыть](tasks/01-python-sql/05-subcount.ipynb) | [Решение](solutions/01-python-sql/05-subcount.ipynb) |
-| 06 | Кратчайший путь, очередь и куча | [Открыть](tasks/01-python-sql/06-route.ipynb) | [Решение](solutions/01-python-sql/06-route.ipynb) |
+| 06 | Очередь, куча и динамическое программирование | [Открыть](tasks/01-python-sql/06-route.ipynb) | [Решение](solutions/01-python-sql/06-route.ipynb) |
 | 07 | SQL с нуля | [Открыть](tasks/01-python-sql/07-sql.ipynb) | [Решение](solutions/01-python-sql/07-sql.ipynb) |
 | 08 | Как соединять таблицы без двойного счёта | [Открыть](tasks/01-python-sql/08-revenue.ipynb) | [Решение](solutions/01-python-sql/08-revenue.ipynb) |
 | 09 | Оконные функции, сессии и возвраты | [Открыть](tasks/01-python-sql/09-sessions.ipynb) | [Решение](solutions/01-python-sql/09-sessions.ipynb) |
@@ -41,7 +41,7 @@ GitHub показывает тетради для чтения. Для запу�
 | 10 | Как работает градиентный бустинг | [Открыть](tasks/02-machine-learning/10-update.ipynb) | [Решение](solutions/02-machine-learning/10-update.ipynb) |
 | 11 | Как подбирать настройки модели | [Открыть](tasks/02-machine-learning/11-tune.ipynb) | [Решение](solutions/02-machine-learning/11-tune.ipynb) |
 | 12 | Как искать структуру в данных без меток | [Открыть](tasks/02-machine-learning/12-reconstruct.ipynb) | [Решение](solutions/02-machine-learning/12-reconstruct.ipynb) |
-| 13 | Сколько времени нужен A/B-тесту | [Открыть](tasks/02-machine-learning/13-plan.ipynb) | [Решение](solutions/02-machine-learning/13-plan.ipynb) |
+| 13 | Как рассчитать длительность A/B-теста | [Открыть](tasks/02-machine-learning/13-plan.ipynb) | [Решение](solutions/02-machine-learning/13-plan.ipynb) |
 | 14 | Как принимать решение по A/B-тесту | [Открыть](tasks/02-machine-learning/14-ctr_ci.ipynb) | [Решение](solutions/02-machine-learning/14-ctr_ci.ipynb) |
 | 15 | Как PyTorch обучает нейронную сеть | [Открыть](tasks/02-machine-learning/15-one_step.ipynb) | [Решение](solutions/02-machine-learning/15-one_step.ipynb) |
 | 15A | PyTorch с нуля | [Открыть](tasks/02-machine-learning/15A-PyTorch.ipynb) | [Решение](solutions/02-machine-learning/15A-PyTorch.ipynb) |
@@ -54,3 +54,7 @@ GitHub показывает тетради для чтения. Для запу�
 | 21 | Как выбрать кандидатов для рекомендаций | [Открыть](tasks/02-machine-learning/21-merge_sources.ipynb) | [Решение](solutions/02-machine-learning/21-merge_sources.ipynb) |
 | 22 | Ранжирование и качество первых позиций | [Открыть](tasks/02-machine-learning/22-ndcg.ipynb) | [Решение](solutions/02-machine-learning/22-ndcg.ipynb) |
 | 23 | Как разбирать результат запуска модели | [Открыть](tasks/02-machine-learning/23-report.ipynb) | [Решение](solutions/02-machine-learning/23-report.ipynb) |
+
+## Устная проверка и ревью кода
+
+[12 вопросов](tasks/quick-check.md) и [объяснения](solutions/quick-check.md). В конце тетрадей 18 и 19 второго тома есть отдельные задачи на поиск ошибок в Transformer и collator.
