@@ -27,6 +27,8 @@ GitHub показывает тетради для чтения. Для запу�
 
 ## II. От данных к моделям
 
+В новой редакции второго тома это номера тетрадей. В практикуме каждой темы указаны прямые ссылки на соответствующие задания и решения. Для поиска и оценки RAG откройте тетрадь 20B.
+
 | Глава | Практика | Задачи | Разбор |
 |---|---|---|---|
 | 01 | Добавляем город к заказам без потерь и дублей | [Открыть](tasks/02-machine-learning/01-enrich.ipynb) | [Решение](solutions/02-machine-learning/01-enrich.ipynb) |
@@ -51,6 +53,7 @@ GitHub показывает тетради для чтения. Для запу�
 | 19 | Тексты разной длины в одном батче | [Открыть](tasks/02-machine-learning/19-next_loss.ipynb) | [Решение](solutions/02-machine-learning/19-next_loss.ipynb) |
 | 19A | Языковая модель с нуля | [Открыть](tasks/02-machine-learning/19A-NLP.ipynb) | [Решение](solutions/02-machine-learning/19A-NLP.ipynb) |
 | 20 | Как выбрать языковую модель для сервиса | [Открыть](tasks/02-machine-learning/20-retrieve.ipynb) | [Решение](solutions/02-machine-learning/20-retrieve.ipynb) |
+| 20B | RAG. Проверка поиска и ответа | [Открыть](tasks/02-machine-learning/20B-RAG.ipynb) | [Решение](solutions/02-machine-learning/20B-RAG.ipynb) |
 | 21 | Как выбрать кандидатов для рекомендаций | [Открыть](tasks/02-machine-learning/21-merge_sources.ipynb) | [Решение](solutions/02-machine-learning/21-merge_sources.ipynb) |
 | 22 | Ранжирование и качество первых позиций | [Открыть](tasks/02-machine-learning/22-ndcg.ipynb) | [Решение](solutions/02-machine-learning/22-ndcg.ipynb) |
 | 23 | Как разбирать результат запуска модели | [Открыть](tasks/02-machine-learning/23-report.ipynb) | [Решение](solutions/02-machine-learning/23-report.ipynb) |
