@@ -27,9 +27,22 @@ GitHub показывает тетради для чтения. Для запу�
 
 ## II. От данных к моделям
 
-В новой редакции второго тома это номера тетрадей. В практикуме каждой темы указаны прямые ссылки на соответствующие задания и решения. Для поиска и оценки RAG откройте тетрадь 20B.
+Номера тетрадей отличаются от номеров глав. В каждой строке есть ссылка на условие и на разбор.
 
-| Глава | Практика | Задачи | Разбор |
+| Глава учебника | Тетради |
+|---|---|
+| 1. Данные и проверка | 01, 03, 11 |
+| 2. Регрессия | 04, 05, 06 |
+| 3. Классификация | 02, 07, 08 |
+| 4. Деревья и ансамбли | 09, 10 |
+| 5. A/B-тесты | 13, 14 |
+| 6. PyTorch | 15, 15A |
+| 7. Текст и Transformer | 16, 17, 18, 19 |
+| 8. Языковые модели и сжатие | 19A, 24, 25 |
+| 9. RAG | 20, 20B |
+| 10. Рекомендации | 12, 21, 22, 23 |
+
+| Тетрадь | Практика | Задачи | Разбор |
 |---|---|---|---|
 | 01 | Добавляем город к заказам без потерь и дублей | [Открыть](tasks/02-machine-learning/01-enrich.ipynb) | [Решение](solutions/02-machine-learning/01-enrich.ipynb) |
 | 02 | Условная вероятность и точность оценок | [Открыть](tasks/02-machine-learning/02-posterior.ipynb) | [Решение](solutions/02-machine-learning/02-posterior.ipynb) |
@@ -52,11 +65,13 @@ GitHub показывает тетради для чтения. Для запу�
 | 18 | Почему модель не должна видеть будущее | [Открыть](tasks/02-machine-learning/18-causal.ipynb) | [Решение](solutions/02-machine-learning/18-causal.ipynb) |
 | 19 | Тексты разной длины в одном батче | [Открыть](tasks/02-machine-learning/19-next_loss.ipynb) | [Решение](solutions/02-machine-learning/19-next_loss.ipynb) |
 | 19A | Языковая модель с нуля | [Открыть](tasks/02-machine-learning/19A-NLP.ipynb) | [Решение](solutions/02-machine-learning/19A-NLP.ipynb) |
-| 20 | Как выбрать языковую модель для сервиса | [Открыть](tasks/02-machine-learning/20-retrieve.ipynb) | [Решение](solutions/02-machine-learning/20-retrieve.ipynb) |
+| 20 | Поиск по косинусному сходству | [Открыть](tasks/02-machine-learning/20-retrieve.ipynb) | [Решение](solutions/02-machine-learning/20-retrieve.ipynb) |
 | 20B | RAG. Проверка поиска и ответа | [Открыть](tasks/02-machine-learning/20B-RAG.ipynb) | [Решение](solutions/02-machine-learning/20B-RAG.ipynb) |
 | 21 | Как выбрать кандидатов для рекомендаций | [Открыть](tasks/02-machine-learning/21-merge_sources.ipynb) | [Решение](solutions/02-machine-learning/21-merge_sources.ipynb) |
 | 22 | Ранжирование и качество первых позиций | [Открыть](tasks/02-machine-learning/22-ndcg.ipynb) | [Решение](solutions/02-machine-learning/22-ndcg.ipynb) |
 | 23 | Как разбирать результат запуска модели | [Открыть](tasks/02-machine-learning/23-report.ipynb) | [Решение](solutions/02-machine-learning/23-report.ipynb) |
+| 24 | Квантизация по таблице уровней | [Открыть](tasks/02-machine-learning/24-quantize.ipynb) | [Решение](solutions/02-machine-learning/24-quantize.ipynb) |
+| 25 | LoRA и проверка обратного прохода | [Открыть](tasks/02-machine-learning/25-lora.ipynb) | [Решение](solutions/02-machine-learning/25-lora.ipynb) |
 
 ## Устная проверка и ревью кода
 
